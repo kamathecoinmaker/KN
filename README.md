@@ -9,7 +9,7 @@ A personal developer portfolio website presenting Kamangu Ng'ona's background, t
 
 **Personal Portfolio Website — Frontend Web Development**
 
-This repository contains a static, responsive portfolio website. It is not a backend service or a full-stack application. Its purpose is to introduce the developer, showcase selected work, communicate technical capabilities, and provide ways for recruiters, clients, and collaborators to make contact.
+This repository contains a static, responsive portfolio website. It is not a backend service or a full-stack application. Its purpose is to introduce me, showcase selected work, communicate technical capabilities, and provide ways for recruiters, clients, and collaborators to make contact.
 
 ## Features
 
